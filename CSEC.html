@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TaskFlow - Personal Task Manager</title>
+</head>
+<body>
+
+    <header>
+        <h1>TaskFlow</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#my-tasks">My Tasks</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+
+        <section>
+            <h2>User Profile</h2>
+            <p>Welcome, <strong>Wakuma D.</strong></p>
+            <p>Role: Software Engineering Student</p>
+        </section>
+    </header>
+
+    <main>
+
+        <section id="dashboard">
+            <h2>Dashboard Overview</h2>
+            <p>A quick summary of your tasks.</p>
+
+            <dl>
+                <dt>Total Tasks</dt>
+                <dd>15</dd>
+
+                <dt>Completed Tasks</dt>
+                <dd>7</dd>
+
+                <dt>Pending Tasks</dt>
+                <dd>5</dd>
+
+                <dt>Overdue Tasks</dt>
+                <dd>3</dd>
+            </dl>
+        </section>
+
+        <section id="new-task">
+            <h2>Create a New Task</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Task Details</legend>
+
+                    <p>
+                        <label for="task-title">Task Title</label><br>
+                        <input type="text" id="task-title" name="title" placeholder="e.g. Finish HTML assignment" required>
+                    </p>
+
+                    <p>
+                        <label for="task-description">Description</label><br>
+                        <textarea id="task-description" name="description" rows="4" cols="40"></textarea>
+                    </p>
+
+                    <p>
+                        <label for="task-due-date">Due Date</label><br>
+                        <input type="date" id="task-due-date" name="due_date" required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Task Classification</legend>
+
+                    <p>
+                        <label for="task-priority">Priority</label><br>
+                        <select id="task-priority" name="priority">
+                            <option value="low">Low</option>
+                            <option value="medium">Medium</option>
+                            <option value="high">High</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="task-category">Category</label><br>
+                        <select id="task-category" name="category">
+                            <option value="personal">Personal</option>
+                            <option value="education">Education</option>
+                            <option value="work">Work</option>
+                            <option value="health">Health</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="task-status">Status</label><br>
+                        <select id="task-status" name="status">
+                            <option value="pending">Pending</option>
+                            <option value="in-progress">In Progress</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Notifications</legend>
+
+                    <p>
+                        <input type="checkbox" id="task-reminder" name="reminder" value="yes">
+                        <label for="task-reminder">Remind me about this task</label>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Submit Task</button>
+                </p>
+
+            </form>
+        </section>
+
+        <section id="search-filter">
+            <h2>Search and Filter Tasks</h2>
+
+            <form action="#" method="get" role="search">
+
+                <fieldset>
+                    <legend>Find a Task</legend>
+
+                    <p>
+                        <label for="search-name">Search by Task Name</label><br>
+                        <input type="search" id="search-name" name="q" placeholder="Search tasks...">
+                    </p>
+
+                    <p>
+                        <label for="filter-category">Category</label><br>
+                        <select id="filter-category" name="category">
+                            <option value="">All Categories</option>
+                            <option value="personal">Personal</option>
+                            <option value="education">Education</option>
+                            <option value="work">Work</option>
+                            <option value="health">Health</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="filter-status">Status</label><br>
+                        <select id="filter-status" name="status">
+                            <option value="">All Statuses</option>
+                            <option value="pending">Pending</option>
+                            <option value="in-progress">In Progress</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Search</button>
+                </p>
+
+            </form>
+        </section>
+
+        <section id="my-tasks">
+            <h2>My Tasks</h2>
+
+            <ul>
+
+                <li>
+                    <article>
+                        <h3>Finish HTML Session 01 Assignment</h3>
+                        <p>Build the structure of the Personal Task Manager using HTML only.</p>
+                        <dl>
+                            <dt>Due Date</dt>
+                            <dd>2026-12-11</dd>
+                            <dt>Priority</dt>
+                            <dd>High</dd>
+                            <dt>Category</dt>
+                            <dd>Education</dd>
+                            <dt>Status</dt>
+                            <dd>In Progress</dd>
+                        </dl>
+                        <p>
+                            <input type="checkbox" id="done-task-1" name="done_task_1">
+                            <label for="done-task-1">Mark as completed</label>
+                        </p>
+                        <p>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </p>
+                    </article>
+                </li>
+
+                <li>
+                    <article>
+                        <h3>Morning Workout</h3>
+                        <p>Thirty minutes of exercise and stretching.</p>
+                        <dl>
+                            <dt>Due Date</dt>
+                            <dd>2026-12-12</dd>
+                            <dt>Priority</dt>
+                            <dd>Medium</dd>
+                            <dt>Category</dt>
+                            <dd>Health</dd>
+                            <dt>Status</dt>
+                            <dd>Pending</dd>
+                        </dl>
+                        <p>
+                            <input type="checkbox" id="done-task-2" name="done_task_2">
+                            <label for="done-task-2">Mark as completed</label>
+                        </p>
+                        <p>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </p>
+                    </article>
+                </li>
+
+                <li>
+                    <article>
+                        <h3>Study CSS Basics</h3>
+                        <p>Read about selectors, colors and the box model before the next session.</p>
+                        <dl>
+                            <dt>Due Date</dt>
+                            <dd>2026-12-14</dd>
+                            <dt>Priority</dt>
+                            <dd>High</dd>
+                            <dt>Category</dt>
+                            <dd>Education</dd>
+                            <dt>Status</dt>
+                            <dd>Pending</dd>
+                        </dl>
+                        <p>
+                            <input type="checkbox" id="done-task-3" name="done_task_3">
+                            <label for="done-task-3">Mark as completed</label>
+                        </p>
+                        <p>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </p>
+                    </article>
+                </li>
+
+                <li>
+                    <article>
+                        <h3>Submit Project Report</h3>
+                        <p>Send the weekly progress report to the team lead.</p>
+                        <dl>
+                            <dt>Due Date</dt>
+                            <dd>2026-12-08</dd>
+                            <dt>Priority</dt>
+                            <dd>Medium</dd>
+                            <dt>Category</dt>
+                            <dd>Work</dd>
+                            <dt>Status</dt>
+                            <dd>Pending</dd>
+                        </dl>
+                        <p>
+                            <input type="checkbox" id="done-task-4" name="done_task_4">
+                            <label for="done-task-4">Mark as completed</label>
+                        </p>
+                        <p>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </p>
+                    </article>
+                </li>
+
+                <li>
+                    <article>
+                        <h3>Buy Groceries</h3>
+                        <p>Get vegetables, bread and fruit for the week.</p>
+                        <dl>
+                            <dt>Due Date</dt>
+                            <dd>2026-12-05</dd>
+                            <dt>Priority</dt>
+                            <dd>Low</dd>
+                            <dt>Category</dt>
+                            <dd>Personal</dd>
+                            <dt>Status</dt>
+                            <dd>Completed</dd>
+                        </dl>
+                        <p>
+                            <input type="checkbox" id="done-task-5" name="done_task_5" checked>
+                            <label for="done-task-5">Mark as completed</label>
+                        </p>
+                        <p>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                        </p>
+                    </article>
+                </li>
+
+            </ul>
+        </section>
+
+        <section id="categories">
+            <h2>Task Categories</h2>
+
+            <dl>
+                <dt>Personal</dt>
+                <dd>Daily activities and personal responsibilities.</dd>
+
+                <dt>Education</dt>
+                <dd>Assignments, studying, and academic activities.</dd>
+
+                <dt>Work</dt>
+                <dd>Professional tasks and work-related responsibilities.</dd>
+
+                <dt>Health</dt>
+                <dd>Exercise, fitness, and health-related activities.</dd>
+
+                <dt>Other</dt>
+                <dd>Activities that do not belong to the categories above.</dd>
+            </dl>
+        </section>
+
+        <section id="about">
+            <h2>About TaskFlow</h2>
+            <p>TaskFlow helps you create tasks, set priorities, organize them into categories, and track your progress.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><strong>TaskFlow</strong> - Personal Task Manager</p>
+        <p><small>&copy; 2026 TaskFlow. All rights reserved.</small></p>
+        <p>Developed by Wakuma D.</p>
+        <address>
+            Contact: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+        </address>
+    </footer>
+
+</body>
+</html>
